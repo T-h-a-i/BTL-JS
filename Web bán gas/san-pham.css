@@ -1,0 +1,133 @@
+/* ======================== 
+   TRANG DANH MỤC SẢN PHẨM (san-pham.css)
+   ======================== */
+
+/* --- Thanh điều hướng phụ (Breadcrumb) --- */
+.breadcrumb {
+    background-color: #fce4ec;
+    padding: 15px 0;
+    margin-bottom: 30px;
+}
+
+.breadcrumb-list {
+    display: flex;
+    gap: 10px;
+    font-size: 0.95rem;
+}
+
+.breadcrumb-list a {
+    color: #555555;
+}
+
+.breadcrumb-list a:hover {
+    color: #d81b60;
+}
+
+.breadcrumb-list span {
+    color: #d81b60;
+    font-weight: 600;
+}
+
+/* --- Bố cục chính (Sidebar trái + Lưới phải) --- */
+.category-layout {
+    display: flex;
+    gap: 30px;
+    padding-bottom: 60px;
+}
+
+/* --- CỘT TRÁI: Bộ lọc (Sidebar) --- */
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.filter-widget {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.filter-title {
+    font-size: 1.1rem;
+    color: #d81b60;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f8bbd0;
+}
+
+.filter-list li {
+    margin-bottom: 10px;
+}
+
+.filter-list label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.filter-list label:hover {
+    color: #d81b60;
+}
+
+/* --- CỘT PHẢI: Danh sách sản phẩm --- */
+.main-content {
+    flex: 1;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eeeeee;
+}
+
+.category-title {
+    font-size: 1.6rem;
+    color: #333333;
+}
+
+/* Bộ sắp xếp */
+.sort-box select {
+    padding: 8px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+}
+
+/* Lưới sản phẩm cho trang danh mục (4 cột) */
+.category-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Phân trang */
+.pagination-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.pagination-wrap a {
+    padding: 8px 15px;
+    border: 1px solid #cccccc;
+    color: #333333;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.pagination-wrap a:hover,
+.pagination-wrap a.active {
+    background-color: #d81b60;
+    color: #ffffff;
+    border-color: #d81b60;
+}
