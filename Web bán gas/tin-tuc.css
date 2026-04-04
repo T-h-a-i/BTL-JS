@@ -1,0 +1,162 @@
+/* ======================== 
+   TRANG TIN TỨC (NEWS PAGE)
+   ======================== */
+
+/* Banner tiêu đề (Giống trang tuyển dụng nhưng đổi màu nền xíu cho khác biệt) */
+.page-banner {
+    background-color: #fce4ec; 
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 1px solid #f8bbd0;
+}
+
+.page-banner h2 {
+    color: #d81b60;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.page-banner p {
+    color: #555555;
+    font-size: 1.1rem;
+}
+
+/* Phần nền chính */
+.news-page {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+}
+
+/* --- LƯỚI TIN TỨC (3 CỘT) --- */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Chia 3 cột đều nhau */
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* --- THẺ BÀI VIẾT (CARD) --- */
+.news-card {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    overflow: hidden; /* Cắt phần ảnh bị tràn do bo góc */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card:hover {
+    transform: translateY(-8px); /* Nhấc cả khung thẻ lên */
+    box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+}
+
+/* Khung bọc ảnh để làm hiệu ứng thu phóng */
+.news-img-box {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.news-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cắt ảnh vừa vặn khung mà không bị méo */
+    transition: transform 0.5s ease;
+}
+
+/* Khi trỏ chuột vào thẻ, ảnh sẽ từ từ phóng to lên 1.1 lần */
+.news-card:hover .news-img-box img {
+    transform: scale(1.1);
+}
+
+/* Nội dung bài viết */
+.news-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* Chiếm phần không gian còn lại */
+}
+
+.news-date {
+    color: #888888;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.news-title {
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.news-title a {
+    color: #222222;
+    transition: color 0.3s;
+}
+
+.news-title a:hover {
+    color: #d81b60;
+}
+
+.news-desc {
+    color: #555555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex: 1; /* Đẩy nút "Xem chi tiết" xuống dưới cùng */
+}
+
+/* Nút xem chi tiết */
+.read-more {
+    display: inline-block;
+    align-self: flex-start; /* Nút chỉ bọc vừa chữ, nằm bên trái */
+    color: #d81b60;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.read-more i {
+    margin-left: 5px;
+    transition: transform 0.3s;
+}
+
+.read-more:hover {
+    color: #ad1457;
+}
+
+.read-more:hover i {
+    transform: translateX(5px); /* Mũi tên dịch sang phải 1 chút */
+}
+
+/* --- PHÂN TRANG (PAGINATION) --- */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.page-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 10px;
+    border: 1px solid #dddddd;
+    background-color: #ffffff;
+    color: #333333;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.page-num:hover,
+.page-num.active {
+    background-color: #d81b60;
+    color: #ffffff;
+    border-color: #d81b60;
+}

@@ -1,0 +1,146 @@
+/* ======================== 
+   TRANG TUYỂN DỤNG (RECRUITMENT PAGE)
+   ======================== */
+
+/* Banner tiêu đề trang */
+.page-banner {
+    background-color: #fce4ec; /* Nền hồng rất nhạt */
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 1px solid #f8bbd0;
+}
+
+.page-banner h2 {
+    color: #d81b60;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.page-banner p {
+    color: #555555;
+    font-size: 1.1rem;
+}
+
+/* Phần nội dung chính */
+.recruitment-page {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+}
+
+.recruitment-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.recruitment-desc {
+    color: #555555;
+    max-width: 700px;
+    margin: 15px auto 0;
+    font-size: 1.05rem;
+}
+
+/* Lưới hiển thị các công việc (Chia 2 cột) */
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Tạo 2 cột bằng nhau */
+    gap: 30px;
+}
+
+/* Thẻ công việc (Job Card) */
+.job-card {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.job-card:hover {
+    transform: translateY(-5px); /* Nhấc nhẹ lên khi trỏ chuột */
+    box-shadow: 0 10px 25px rgba(216, 27, 96, 0.1);
+    border-color: #d81b60; /* Viền hồng khi hover */
+}
+
+/* Phần đầu thẻ: Tiêu đề & Số lượng */
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    border-bottom: 1px dashed #eeeeee;
+    padding-bottom: 15px;
+}
+
+.job-title {
+    color: #d81b60;
+    font-size: 1.4rem;
+    font-family: 'Montserrat', sans-serif;
+    flex: 1;
+}
+
+.job-quantity {
+    background-color: #e8f5e9; /* Nền xanh lá nhạt */
+    color: #2e7d32; /* Chữ xanh lá đậm */
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+    margin-left: 15px;
+}
+
+/* Phần nội dung chi tiết */
+.job-body {
+    flex: 1; /* Chiếm hết khoảng trống để đẩy nút bấm xuống dưới cùng */
+}
+
+.job-body p {
+    margin-bottom: 12px;
+    color: #444444;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    display: flex;
+    align-items: flex-start; /* Căn thẳng hàng icon và đoạn văn nhiều dòng */
+}
+
+.job-body p i {
+    color: #d81b60;
+    font-size: 1.1rem;
+    margin-top: 4px; /* Chỉnh icon ngang với dòng chữ đầu tiên */
+    width: 25px; /* Cố định độ rộng icon */
+    flex-shrink: 0;
+}
+
+.job-body p strong {
+    color: #222222;
+    width: 90px;
+    white-space: nowrap; /*giúp cho chữ ko rơi xuống dưới*/
+    flex-shrink: 0;
+}
+
+.job-body p span{
+    flex: 1; /*Tự động chiếm phần diện tích còn lại*/
+}
+/* Nút nộp hồ sơ */
+.job-footer {
+    margin-top: 25px;
+    text-align: right;
+}
+
+.btn-apply {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #d81b60;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.btn-apply:hover {
+    background-color: #ad1457;
+}

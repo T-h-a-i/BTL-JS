@@ -1,0 +1,195 @@
+/* ===TRANG ĐĂNG NHẬP=== */
+.login-page {
+    padding: 80px 0;
+    background-color: #f8f9fa; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh; 
+}
+
+/* Khung form trắng */
+.login-box {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px; 
+    margin: 0 auto;
+    padding: 40px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); 
+}
+
+.login-title {
+    text-align: center;
+    color: #d81b60; 
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* --- Khu vực nhập liệu --- */
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333333;
+    font-size: 0.95rem;
+}
+
+.input-group input {
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    transition: border-color 0.3s;
+    width: 100%;
+}
+
+.input-group input:focus {
+    border-color: #d81b60; 
+}
+
+/* --- Biểu tượng Con Mắt trong ô Mật khẩu --- */
+.password-wrapper {
+    position: relative; /* Dùng làm điểm tựa cho con mắt */
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    padding-right: 40px; /* Chừa chỗ trống bên phải để con mắt không đè lên chữ */
+}
+
+#togglePassword {
+    position: absolute;
+    right: 15px; /* Đặt icon sang bên phải */
+    cursor: pointer;
+    color: #777777;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+#togglePassword:hover {
+    color: #d81b60;
+}
+
+/* --- Liên kết phụ & Nút Đăng Nhập --- */
+.forgot-password {
+    text-align: right;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+.forgot-password a {
+    color: #d81b60;
+    font-weight: 500;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+.btn-submit-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #d81b60;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.btn-submit-login:hover {
+    background-color: #ad1457;
+}
+
+/* --- Dòng chia cách --- */
+.login-divider {
+    text-align: center;
+    margin: 30px 0;
+    position: relative;
+}
+
+.login-divider::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: #eeeeee;
+    z-index: 1;
+}
+
+.login-divider span {
+    position: relative;
+    z-index: 2;
+    background-color: #ffffff;
+    padding: 0 15px;
+    color: #777777;
+    font-size: 0.9rem;
+}
+
+/* --- Nút Mạng Xã Hội Hình Tròn --- */
+.social-login-group {
+    display: flex;
+    flex-direction: row; 
+    justify-content: center;
+    gap: 20px; 
+}
+
+.btn-social {
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    width: 50px; 
+    height: 50px; 
+    border-radius: 50%; 
+    border: 2px solid transparent; 
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+.btn-social i {
+    font-size: 1.5rem; 
+    color: #FFFFFF; 
+}
+
+.btn-social:hover {
+    transform: translateY(-3px); 
+}
+
+.btn-facebook { background-color: #1877F2; }
+.btn-facebook:hover { background-color: #0d6efd; box-shadow: 0 5px 15px rgba(24, 119, 242, 0.4); }
+
+.btn-google { background-color: #DB4437; }
+.btn-google:hover { background-color: #c13d30; box-shadow: 0 5px 15px rgba(219, 68, 55, 0.4); }
+
+.btn-apple { background-color: #000000; }
+.btn-apple:hover { background-color: #333333; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4); }
+
+.register-hint {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.95rem;
+}
+
+.register-hint a {
+    color: #d81b60;
+    font-weight: bold;
+}
+
+.register-hint a:hover {
+    text-decoration: underline;
+}

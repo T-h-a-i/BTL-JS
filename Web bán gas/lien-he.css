@@ -1,0 +1,117 @@
+/* ======================== 
+   TRANG LIÊN HỆ
+   ======================== */
+.contact-page {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+/* Chia đôi màn hình thành 2 cột bằng Grid */
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 cột có độ rộng bằng nhau */
+    gap: 60px; /* Khoảng trống ở giữa 2 cột */
+}
+
+/* --- Định dạng Tiêu đề --- */
+.contact-heading {
+    color: #d81b60; /* Hồng đậm thương hiệu */
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-family: 'Montserrat', sans-serif;
+    border-bottom: 2px solid #d81b60;
+    display: inline-block; /* Để đường viền dưới gạch vừa bằng chữ */
+    padding-bottom: 8px;
+}
+
+/* --- CỘT TRÁI: THÔNG TIN ĐỊA CHỈ --- */
+.address-list {
+    margin-bottom: 30px;
+}
+
+.address-list li {
+    display: flex;
+    align-items: flex-start; /* Gióng thẳng icon với dòng chữ đầu tiên */
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #444444;
+    line-height: 1.5;
+}
+
+.address-list li i {
+    color: #d81b60;
+    font-size: 1.2rem;
+    margin-top: 3px;
+    width: 25px;
+    text-align: center;
+}
+
+.address-list li strong {
+    display: block; /* Ép tên công ty đứng 1 dòng riêng */
+    color: #222222;
+    margin-bottom: 3px;
+}
+
+.extra-contact p {
+    margin-bottom: 12px;
+    color: #222222;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.extra-contact i {
+    color: #d81b60;
+    font-size: 1.2rem;
+    width: 25px;
+    text-align: center;
+}
+
+/* --- CỘT PHẢI: FORM ĐIỀN THÔNG TIN --- */
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Chia 4 input thành 2 cột */
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 15px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #d81b60; /* Đổi viền hồng khi bấm vào */
+}
+
+/* Ép phần Nhập nội dung (textarea) chiếm cả 2 cột */
+.contact-form textarea {
+    grid-column: span 2; 
+    resize: vertical; /* Chỉ cho phép kéo dài form xuống dưới */
+}
+
+/* Nút Gửi */
+.btn-submit-contact {
+    grid-column: span 1; /* Nút Gửi nằm gọn ở cột bên trái */
+    width: max-content; /* Độ rộng ôm vừa chữ */
+    background-color: #d81b60;
+    color: #ffffff;
+    border: none;
+    padding: 10px 40px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit-contact:hover {
+    background-color: #ad1457;
+}
