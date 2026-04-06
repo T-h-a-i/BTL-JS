@@ -1,6 +1,4 @@
-/* ======================== 
-   TRANG LIÊN HỆ
-   ======================== */
+/* TRANG LIÊN HỆ*/
 .contact-page {
     padding: 60px 0;
     background-color: #ffffff;
@@ -13,7 +11,7 @@
     gap: 60px; /* Khoảng trống ở giữa 2 cột */
 }
 
-/* --- Định dạng Tiêu đề --- */
+/*  Định dạng Tiêu đề */
 .contact-heading {
     color: #d81b60; /* Hồng đậm thương hiệu */
     font-size: 1.3rem;
@@ -25,7 +23,7 @@
     padding-bottom: 8px;
 }
 
-/* --- CỘT TRÁI: THÔNG TIN ĐỊA CHỈ --- */
+/* CỘT TRÁI: THÔNG TIN ĐỊA CHỈ  */
 .address-list {
     margin-bottom: 30px;
 }
@@ -68,7 +66,7 @@
     text-align: center;
 }
 
-/* --- CỘT PHẢI: FORM ĐIỀN THÔNG TIN --- */
+/*  CỘT PHẢI: FORM ĐIỀN THÔNG TIN */
 .contact-form {
     display: grid;
     grid-template-columns: 1fr 1fr; /* Chia 4 input thành 2 cột */
